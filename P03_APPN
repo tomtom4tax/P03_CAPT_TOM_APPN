@@ -1,0 +1,975 @@
+
+P 03 CAPT_TOM INTERAKTIF ANALISIS POTENSI PENERIMAAN NEGARA - PKN STAN.html
+100%
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analisis Potensi Penerimaan Negara - Pertemuan Ke-3 | PKN STAN</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            mint: {
+              50: '#F0FAF5',
+              100: '#E8F7F0',
+              200: '#D1EFE1',
+              300: '#A7DEC4',
+              400: '#6BC49C',
+              500: '#35A375',
+              600: '#1E825A',
+              700: '#156647',
+              800: '#0E4B35',
+              900: '#063324',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Latar belakang utama SystemMintColor yang lembut & akademik */
+    body {
+      background: linear-gradient(135deg, #F0FAF5 0%, #E8F7F0 50%, #F4FCF8 100%);
+      color: #0F2922;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Transisi slide */
+    .slide {
+      display: none;
+      animation: fadeSlideIn 0.35s ease-out forwards;
+    }
+    .slide.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom scrollbar halus */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #E8F7F0; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb { background: #A7DEC4; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #6BC49C; }
+
+    /* Tabel sortable */
+    th.sortable { cursor: pointer; user-select: none; transition: background 0.2s; }
+    th.sortable:hover { background-color: #156647; }
+    th.sortable::after { content: ' ⇅'; opacity: 0.6; font-size: 0.75rem; }
+    th.sortable.asc::after { content: ' ↑'; opacity: 1; }
+    th.sortable.desc::after { content: ' ↓'; opacity: 1; }
+
+    /* Glass card akademik */
+    .mint-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #D1EFE1;
+      box-shadow: 0 4px 20px rgba(6, 51, 36, 0.05);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased">
+
+  <!-- HEADER / NAVIGASI ATAS -->
+  <header class="sticky top-0 z-40 bg-mint-50/90 backdrop-blur-md border-b border-mint-200 px-4 sm:px-8 py-3">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-mint-700 text-white font-extrabold flex items-center justify-center shadow-sm text-sm">
+          3
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-bold text-mint-900 leading-tight">
+            Analisis Potensi Penerimaan Negara
+          </h1>
+          <p class="text-[11px] sm:text-xs text-mint-700 font-medium">
+            Pertemuan Ke-3 • PKN STAN • SystemMint Edition
+          </p>
+        </div>
+      </div>
+
+      <!-- Tombol Lompat ke Slide -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:pb-0" aria-label="Navigasi Slide">
+        <button onclick="goToSlide(1)" data-nav="1" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold transition-all">1. Cover</button>
+        <button onclick="goToSlide(2)" data-nav="2" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold transition-all">2. Anatomi &amp; SWOT</button>
+        <button onclick="goToSlide(3)" data-nav="3" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold transition-all">3. Sebaran Wilayah</button>
+        <button onclick="goToSlide(4)" data-nav="4" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold transition-all">4. Tren Sektor</button>
+        <button onclick="goToSlide(5)" data-nav="5" class="nav-pill px-3 py-1.5 rounded-full text-xs font-semibold transition-all">5. PDB vs Pajak</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA (5 SLIDE) -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-8 py-6 sm:py-8">
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 1: HALAMAN DEPAN (COVER) -->
+    <!-- ============================================================ -->
+    <section id="slide-1" class="slide active">
+      <div class="mint-card rounded-3xl overflow-hidden border border-mint-200 shadow-lg">
+        <div class="grid lg:grid-cols-12 min-h-[540px]">
+          <!-- Kolom Kiri: Konten Utama -->
+          <div class="lg:col-span-8 p-8 sm:p-12 lg:p-16 flex flex-col justify-center bg-gradient-to-br from-mint-800 via-mint-900 to-[#042419] text-white relative overflow-hidden">
+            <!-- Ornamen latar geometris halus -->
+            <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-mint-500/15 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-20 -left-20 w-64 h-64 rounded-full bg-emerald-400/10 blur-2xl pointer-events-none"></div>
+
+            <div class="relative z-10">
+              <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-mint-600/40 border border-mint-400/40 text-mint-200 text-xs font-bold tracking-wider uppercase mb-6">
+                <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+                PERTEMUAN KE-3 &bull; PKN STAN UNTUK INDONESIA
+              </span>
+
+              <h2 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white mb-5">
+                Analisis Potensi Penerimaan Negara
+              </h2>
+
+              <p class="text-base sm:text-xl text-mint-100 leading-relaxed max-w-2xl mb-8">
+                Perbandingan Antar Negara PDB dan Potensi Penerimaan Negara
+                <span class="text-emerald-300 font-semibold">(Pajak, Bea dan Cukai)</span>
+              </p>
+
+              <!-- Teks Wajib: Disarikan oleh Dr. Rachmad Utomo -->
+              <div class="inline-block border-l-4 border-amber-400 pl-4 py-1 mb-9 bg-white/5 rounded-r-lg pr-5">
+                <p class="text-sm sm:text-base font-semibold text-amber-200">
+                  Disarikan oleh Dr. Rachmad Utomo
+                </p>
+                <p class="text-xs text-mint-200">Mata Kuliah Analisis Potensi Penerimaan Negara &bull; pknstan.ac.id</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4">
+                <button onclick="goToSlide(2)" class="px-7 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-mint-950 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                  Mulai Presentasi <span aria-hidden="true">&rarr;</span>
+                </button>
+                <span class="text-xs text-mint-300 hidden sm:inline">
+                  Gunakan tombol panah keyboard <kbd class="px-1.5 py-0.5 bg-white/10 rounded border border-white/20">←</kbd> <kbd class="px-1.5 py-0.5 bg-white/10 rounded border border-white/20">→</kbd> untuk navigasi
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Ringkasan Agenda Kuliah -->
+          <div class="lg:col-span-4 bg-mint-50 p-8 sm:p-10 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-mint-200">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-mint-700 mb-5">Agenda Pembahasan</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-mint-200 text-mint-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</span>
+                <div>
+                  <p class="text-sm font-bold text-mint-900">Anatomi PDB &amp; Analisis SWOT</p>
+                  <p class="text-xs text-mint-700">Komparasi 7 negara terhadap Indonesia (2022–2025)</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-mint-200 text-mint-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</span>
+                <div>
+                  <p class="text-sm font-bold text-mint-900">Sebaran Sektor Dominan RI</p>
+                  <p class="text-xs text-mint-700">Peta data interaktif 36 provinsi &amp; strategi pemerataan</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-mint-200 text-mint-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">04</span>
+                <div>
+                  <p class="text-sm font-bold text-mint-900">Tren Sektor Ekonomi Unggulan</p>
+                  <p class="text-xs text-mint-700">Pertumbuhan YoY 2023–2025 (BPS, BI, WB, ADB, OECD, IMF)</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-mint-200 text-mint-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">05</span>
+                <div>
+                  <p class="text-sm font-bold text-mint-900">PDB Sektoral vs Pajak Bruto</p>
+                  <p class="text-xs text-mint-700">Tabel sortable 17 sektor &amp; penyebab divergensi fiskal</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 2: ANATOMI PDB & PENDEKATAN SWOT -->
+    <!-- ============================================================ -->
+    <section id="slide-2" class="slide">
+      <div class="mb-6">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-mint-600">Halaman 2 &bull; Perbandingan Global</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-mint-900 mt-1">Anatomi PDB di Beberapa Negara</h2>
+        <p class="text-sm sm:text-base text-mint-700 mt-1">
+          Industri Pengolahan dan Perdagangan Konsisten Menjadi Sektor Utama di Beberapa Negara (2023–2025)
+        </p>
+      </div>
+
+      <!-- Grid Grafik + Panel SWOT -->
+      <div class="grid lg:grid-cols-12 gap-6 mb-6">
+        <!-- Grafik Batang Bertumpuk Interaktif (Chart.js) -->
+        <div class="lg:col-span-7 mint-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-sm sm:text-base font-bold text-mint-900">Struktur Kontribusi Sektor terhadap PDB (%)</h3>
+            <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-mint-100 text-mint-700">Interaktif (Hover)</span>
+          </div>
+          <div class="relative h-[380px] sm:h-[420px] w-full">
+            <canvas id="chartGlobalPDB"></canvas>
+          </div>
+          <p class="text-[11px] text-mint-600 mt-3">
+            Sumber: DOSM, GSO, SingStat, NBS, KOSTAT, BEA, MOSPI, BPS (2022–2025 diolah). Catatan: "Lainnya" mencakup sektor pendukung non-utama sesuai ketersediaan statistik tiap negara.
+          </p>
+        </div>
+
+        <!-- Tab Interaktif Perbandingan SWOT vs Indonesia -->
+        <div class="lg:col-span-5 mint-card rounded-2xl p-5 sm:p-6 flex flex-col">
+          <h3 class="text-sm sm:text-base font-bold text-mint-900 mb-1">Analisis SWOT: Negara Pembanding vs Indonesia</h3>
+          <p class="text-xs text-mint-700 mb-4">Pilih negara untuk melihat perbandingan struktur PDB &amp; potensi Pajak, Bea dan Cukai terhadap Indonesia:</p>
+
+          <!-- Pilihan Tab Negara -->
+          <div id="swot-tabs" class="flex flex-wrap gap-1.5 mb-4">
+            <button onclick="renderSWOT('Tiongkok')" data-swot="Tiongkok" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">Tiongkok</button>
+            <button onclick="renderSWOT('Vietnam')" data-swot="Vietnam" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">Vietnam</button>
+            <button onclick="renderSWOT('Korea Selatan')" data-swot="Korea Selatan" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">Korea Selatan</button>
+            <button onclick="renderSWOT('Singapura')" data-swot="Singapura" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">Singapura</button>
+            <button onclick="renderSWOT('AS')" data-swot="AS" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">AS</button>
+            <button onclick="renderSWOT('India')" data-swot="India" class="swot-tab px-3 py-1.5 rounded-lg text-xs font-bold transition-all">India</button>
+          </div>
+
+          <!-- Konten Dinamis SWOT -->
+          <div id="swot-content" class="flex-grow flex flex-col gap-3"></div>
+        </div>
+      </div>
+
+      <!-- Panel Ringkas: Apakah Indonesia dapat menyusul? -->
+      <div class="mint-card rounded-2xl p-5 sm:p-6 bg-gradient-to-r from-mint-800 to-mint-900 text-white border-0">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Refleksi Strategis</span>
+            <h3 class="text-lg font-bold text-black">Apakah Indonesia Dapat Menyusul Negara Tersebut? Apa Prasyaratnya?</h3>
+          </div>
+          <span class="px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-bold self-start md:self-auto">
+            Ya, dengan Transformasi Struktural
+          </span>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <div class="bg-black/10 rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs font-bold text-amber-300 mb-1">1. Hilirisasi Bernilai Tambah</p>
+            <p class="text-xs text-mint-100 leading-relaxed">Mendorong industri pengolahan lanjutan (baterai EV, elektronik, petrokimia) agar tidak bergantung pada bahan mentah.</p>
+          </div>
+          <div class="bg-black/10 rounded-xl p-3.5 border border-black/10">
+            <p class="text-xs font-bold text-amber-300 mb-1">2. Reformasi Pajak (Coretax)</p>
+            <p class="text-xs text-mint-100 leading-relaxed">Digitalisasi administrasi perpajakan dan integrasi data kepabeanan untuk menutup <em>tax gap</em> &amp; meningkatkan kepatuhan.</p>
+          </div>
+          <div class="bg-black/10 rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs font-bold text-amber-300 mb-1">3. Tax Ratio &amp; Basis Formal</p>
+            <p class="text-xs text-mint-100 leading-relaxed">Memperluas basis pajak formal dari sektor informal/UMKM dan optimalisasi pajak sektor jasa digital.</p>
+          </div>
+          <div class="bg-black/10 rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs font-bold text-amber-300 mb-1">4. Kepastian Hukum &amp; FDI</p>
+            <p class="text-xs text-mint-100 leading-relaxed">Kemudahan perizinan, stabilitas regulasi investasi manufaktur, serta penurunan biaya logistik nasional.</p>
+          </div>
+          <div class="bg-black/10 rounded-xl p-3.5 border border-white/10">
+            <p class="text-xs font-bold text-amber-300 mb-1">5. SDM Vokasi &amp; Teknologi</p>
+            <p class="text-xs text-mint-100 leading-relaxed">Peningkatan belanja R&amp;D dan sinkronisasi pendidikan vokasi dengan kebutuhan industri berteknologi tinggi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 3: SEBARAN SEKTOR DOMINAN DI WILAYAH INDONESIA -->
+    <!-- ============================================================ -->
+    <section id="slide-3" class="slide">
+      <div class="mb-5">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-mint-600">Halaman 3 &bull; Analisis Spasial Provinsi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-mint-900 mt-1">Sebaran Sektor Dominan di Wilayah Indonesia</h2>
+        <p class="text-sm sm:text-base text-mint-700 mt-1">
+          Pertanian dan Industri Pengolahan Mendominasi PDB Sebagian Besar Provinsi di Indonesia
+        </p>
+      </div>
+
+      <!-- SATU SET KONTROL FILTER TUNGGAL (TANPA DUPLIKASI "SEMUA" ATAU "PER PROVINSI") -->
+      <div class="mint-card rounded-2xl p-4 sm:p-5 mb-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div id="sector-filter-bar" class="flex flex-wrap gap-2">
+            <!-- Tombol filter di-render satu kali secara dinamis oleh JS -->
+          </div>
+          <div class="w-full md:w-64 shrink-0">
+            <input
+              id="province-search"
+              type="text"
+              placeholder="Cari nama provinsi..."
+              oninput="renderProvinces()"
+              class="w-full px-3.5 py-2 rounded-xl border border-mint-200 bg-mint-50/70 text-sm text-mint-900 placeholder-mint-500 focus:outline-none focus:ring-2 focus:ring-mint-500"
+            />
+          </div>
+        </div>
+        <div class="flex items-center justify-between mt-3 pt-3 border-t border-mint-100 text-xs text-mint-700">
+          <span id="province-count-label" class="font-semibold">Menampilkan 36 provinsi</span>
+          <span>Sumber data: BPS (diolah)</span>
+        </div>
+      </div>
+
+      <!-- Grid Kartu Provinsi Interaktif -->
+      <div id="province-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-6">
+        <!-- Kartu 36 provinsi di-render oleh JS -->
+      </div>
+
+      <!-- Panel Strategis Pemerataan -->
+      <div class="mint-card rounded-2xl p-5 sm:p-6">
+        <h3 class="text-base font-bold text-mint-900 mb-3">Strategi &amp; Prasyarat Mendorong Pemerataan Sektor Dominan ke Seluruh Indonesia</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-xl bg-mint-50 border border-mint-200">
+            <p class="text-xs font-extrabold text-mint-800 uppercase mb-1">1. Konektivitas &amp; Energi</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Penguatan infrastruktur pelabuhan, jaringan jalan, dan pasokan listrik andal di luar Pulau Jawa untuk menarik pabrik manufaktur.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-mint-50 border border-mint-200">
+            <p class="text-xs font-extrabold text-mint-800 uppercase mb-1">2. Hilirisasi di Lokasi Ekstraksi</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Membangun smelter dan agroindustri langsung di wilayah tambang/perkebunan (Sulawesi, Maluku, Kalimantan, Papua, Sumatera).</p>
+          </div>
+          <div class="p-4 rounded-xl bg-mint-50 border border-mint-200">
+            <p class="text-xs font-extrabold text-mint-800 uppercase mb-1">3. Insentif KEK &amp; Kawasan Berikat</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Pemberian <em>tax holiday</em>, fasilitas kepabeanan, dan penyederhanaan perizinan yang lebih menarik bagi kawasan luar Jawa.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-mint-50 border border-mint-200">
+            <p class="text-xs font-extrabold text-mint-800 uppercase mb-1">4. Ekosistem Logistik &amp; SDM</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Pengembangan tol laut terintegrasi dan penguatan balai latihan kerja/vokasi daerah yang sesuai potensi unggulan lokal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 4: PERKEMBANGAN SEKTOR EKONOMI UNGGULAN -->
+    <!-- ============================================================ -->
+    <section id="slide-4" class="slide">
+      <div class="mb-6">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-mint-600">Halaman 4 &bull; Tren Triwulanan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-mint-900 mt-1">Perkembangan Sektor Ekonomi Unggulan di Indonesia</h2>
+        <p class="text-sm sm:text-base text-mint-700 mt-1">
+          Tren Pertumbuhan PDB Sektoral (YoY, 3 Tahun Terakhir 2023–2025)
+        </p>
+      </div>
+
+      <!-- 3 Kartu KPI Sektor Unggulan -->
+      <div class="grid md:grid-cols-3 gap-4 mb-6">
+        <div class="mint-card rounded-2xl p-5 border-l-4 border-l-emerald-600">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xs font-bold text-mint-700 uppercase">Sektor #1 Penyumbang Pajak</span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">~18,99% PDB</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-mint-900">Industri Pengolahan</h3>
+          <p class="text-2xl font-extrabold text-emerald-700 mt-2">4,1% – 5,4% <span class="text-xs font-semibold text-mint-600">YoY</span></p>
+          <p class="text-xs text-mint-700 mt-1">Didorong manufaktur logam dasar, makanan-minuman, dan hilirisasi.</p>
+        </div>
+        <div class="mint-card rounded-2xl p-5 border-l-4 border-l-amber-500">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xs font-bold text-mint-700 uppercase">Sektor #2 Penyumbang Pajak</span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">~13,07% PDB</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-mint-900">Perdagangan</h3>
+          <p class="text-2xl font-extrabold text-amber-600 mt-2">4,5% – 5,7% <span class="text-xs font-semibold text-mint-600">YoY</span></p>
+          <p class="text-xs text-mint-700 mt-1">Resilien ditopang konsumsi rumah tangga &amp; aktivitas e-commerce.</p>
+        </div>
+        <div class="mint-card rounded-2xl p-5 border-l-4 border-l-teal-600">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xs font-bold text-mint-700 uppercase">Sektor #3 Penyumbang Pajak</span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-teal-100 text-teal-800">~9,15% PDB</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-mint-900">Pertambangan</h3>
+          <p class="text-2xl font-extrabold text-teal-700 mt-2">2,0% – 9,3% <span class="text-xs font-semibold text-mint-600">YoY</span></p>
+          <p class="text-xs text-mint-700 mt-1">Dinamis mengikuti siklus harga komoditas global &amp; kebijakan hilirisasi.</p>
+        </div>
+      </div>
+
+      <!-- Grafik Tren Triwulanan Interaktif -->
+      <div class="mint-card rounded-2xl p-5 sm:p-6 mb-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-mint-900">Infografis Tren Pertumbuhan Triwulanan YoY (%) — Q1 2023 s.d. Q4 2025</h3>
+            <p class="text-xs text-mint-600">Q3–Q4 2025 menggunakan garis putus-putus sebagai proyeksi konsensus WB, IMF, BI, ADB &amp; OECD</p>
+          </div>
+          <div class="flex gap-1.5">
+            <button onclick="toggleTrendDataset('all')" id="trend-btn-all" class="trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-700 text-white">Semua</button>
+            <button onclick="toggleTrendDataset(0)" id="trend-btn-0" class="trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-100 text-mint-800">Industri</button>
+            <button onclick="toggleTrendDataset(1)" id="trend-btn-1" class="trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-100 text-mint-800">Perdagangan</button>
+            <button onclick="toggleTrendDataset(2)" id="trend-btn-2" class="trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-100 text-mint-800">Pertambangan</button>
+          </div>
+        </div>
+        <div class="relative h-[320px] sm:h-[360px] w-full">
+          <canvas id="chartTrends"></canvas>
+        </div>
+        <div class="mt-4 pt-3 border-t border-mint-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-mint-700">
+          <span><strong>Sumber Data:</strong> BPS, Bank Indonesia (BI), World Bank (WB), ADB, OECD, dan IMF (diolah)</span>
+          <span>Catatan: Garis putus-putus menandakan proyeksi TW III–IV 2025</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- SLIDE 5: PERBANDINGAN PDB SEKTORAL VS PENERIMAAN PAJAK BRUTO -->
+    <!-- ============================================================ -->
+    <section id="slide-5" class="slide">
+      <div class="mb-6">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-mint-600">Halaman 5 &bull; Evaluasi Elastisitas Fiskal</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-mint-900 mt-1">Perbandingan PDB Sektoral dan Penerimaan Pajak Bruto</h2>
+        <p class="text-sm sm:text-base text-mint-700 mt-1">
+          Mengapa Pertumbuhan PDB Sektoral Tidak Selalu Sejalan dengan Penerimaan Negara?
+        </p>
+      </div>
+
+      <!-- Tabel Interaktif Sortable -->
+      <div class="mint-card rounded-2xl overflow-hidden mb-6">
+        <div class="px-5 py-4 bg-mint-50 border-b border-mint-200 flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-bold text-mint-900">Tabel Komparasi 17 Sektor (s.d. Desember 2024)</h3>
+          <span class="text-xs text-mint-700">Klik judul kolom untuk mengurutkan data &bull; Sumber: BPS &amp; Cube DJP (diolah)</span>
+        </div>
+        <div class="overflow-x-auto max-h-[420px]">
+          <table id="tax-gdp-table" class="w-full text-left border-collapse text-sm">
+            <thead class="sticky top-0 bg-mint-800 text-white text-xs uppercase tracking-wider z-10">
+              <tr>
+                <th class="sortable px-4 py-3 font-bold" onclick="sortTable('sektor')">Sektor Ekonomi</th>
+                <th class="sortable px-4 py-3 font-bold text-right" onclick="sortTable('pdbDist')">Distribusi PDB (%)</th>
+                <th class="sortable px-4 py-3 font-bold text-right" onclick="sortTable('pdbGrowth')">Pertumbuhan PDB (%)</th>
+                <th class="sortable px-4 py-3 font-bold text-right" onclick="sortTable('taxDist')">Distribusi Pajak (%)</th>
+                <th class="sortable px-4 py-3 font-bold text-right" onclick="sortTable('taxGrowth')">Pertumbuhan Pajak (%)</th>
+                <th class="px-4 py-3 font-bold text-center">Rasio Pajak/PDB</th>
+              </tr>
+            </thead>
+            <tbody id="tax-gdp-tbody" class="divide-y divide-mint-100 bg-white">
+              <!-- Di-render secara dinamis oleh JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 6 Kartu Analisis Penyebab Divergensi -->
+      <div>
+        <h3 class="text-base font-bold text-mint-900 mb-3">6 Faktor Penyebab Divergensi PDB Sektoral vs Penerimaan Pajak</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-emerald-600">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">1. Dominasi Sektor Informal &amp; UMKM</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Sektor padat karya seperti Pertanian &amp; Akomodasi/Mamin didominasi pelaku mikro di bawah PTKP atau belum teradministrasi formal.</p>
+          </div>
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-amber-500">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">2. Insentif Fiskal &amp; Fasilitas Kepabeanan</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Pemberian <em>tax holiday</em>, pembebasan PPN barang kebutuhan pokok/strategis, dan fasilitas KEK mengurangi setoran pajak jangka pendek.</p>
+          </div>
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-teal-600">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">3. Perbedaan Basis Perhitungan</p>
+            <p class="text-xs text-mint-700 leading-relaxed">PDB dihitung berdasarkan nilai tambah riil (ADHK), sedangkan pajak berbasis omzet, laba fiskal, dan harga komoditas berlaku.</p>
+          </div>
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-sky-600">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">4. Pembagian Pajak Pusat vs Daerah</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Sebagian aktivitas Akomodasi &amp; Makan Minum dipungut melalui pajak daerah (PBJT Hotel/Restoran), bukan pajak pusat DJP.</p>
+          </div>
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-indigo-600">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">5. Jeda Waktu (Time Lag) Penyetoran</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Pelaporan PPh Badan tahunan dan proyek konstruksi multi-tahun menimbulkan selisih waktu antara produksi ekonomi dan kas masuk.</p>
+          </div>
+          <div class="mint-card rounded-xl p-4 border-l-4 border-l-rose-600">
+            <p class="text-xs font-extrabold text-mint-900 mb-1">6. Kepatuhan &amp; Shadow Economy</p>
+            <p class="text-xs text-mint-700 leading-relaxed">Adanya <em>tax gap</em>, penghindaran pajak, dan transaksi bawah tanah (<em>shadow economy</em>) menahan laju elastisitas penerimaan negara.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / KONTROL SLIDE BAWAH -->
+  <footer class="sticky bottom-0 z-40 bg-mint-50/95 backdrop-blur-md border-t border-mint-200 px-4 sm:px-8 py-3">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <button
+        id="btn-prev"
+        onclick="prevSlide()"
+        class="px-4 py-2 rounded-xl bg-white border border-mint-300 text-mint-900 font-semibold text-xs sm:text-sm hover:bg-mint-100 disabled:opacity-40 disabled:cursor-not-allowed transition-all flex items-center gap-1.5 shadow-sm"
+      >
+        &larr; Sebelumnya
+      </button>
+
+      <div class="flex items-center gap-2">
+        <span id="slide-indicator" class="text-xs sm:text-sm font-bold text-mint-800">Slide 1 dari 5</span>
+        <div class="hidden sm:flex items-center gap-1.5 ml-2">
+          <button onclick="goToSlide(1)" data-dot="1" class="dot-ind w-2.5 h-2.5 rounded-full transition-all" aria-label="Slide 1"></button>
+          <button onclick="goToSlide(2)" data-dot="2" class="dot-ind w-2.5 h-2.5 rounded-full transition-all" aria-label="Slide 2"></button>
+          <button onclick="goToSlide(3)" data-dot="3" class="dot-ind w-2.5 h-2.5 rounded-full transition-all" aria-label="Slide 3"></button>
+          <button onclick="goToSlide(4)" data-dot="4" class="dot-ind w-2.5 h-2.5 rounded-full transition-all" aria-label="Slide 4"></button>
+          <button onclick="goToSlide(5)" data-dot="5" class="dot-ind w-2.5 h-2.5 rounded-full transition-all" aria-label="Slide 5"></button>
+        </div>
+      </div>
+
+      <button
+        id="btn-next"
+        onclick="nextSlide()"
+        class="px-4 py-2 rounded-xl bg-mint-700 text-white font-semibold text-xs sm:text-sm hover:bg-mint-800 disabled:opacity-40 disabled:cursor-not-allowed transition-all flex items-center gap-1.5 shadow-sm"
+      >
+        Berikutnya &rarr;
+      </button>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT INLINE -->
+  <script>
+    // =========================================================================
+    // 1. NAVIGASI SLIDE DECK
+    // =========================================================================
+    let currentSlide = 1;
+    const totalSlides = 5;
+    let chartsInitialized = false;
+
+    function goToSlide(n) {
+      if (n < 1 || n > totalSlides) return;
+      currentSlide = n;
+
+      // Tampilkan slide aktif
+      document.querySelectorAll('.slide').forEach(el => el.classList.remove('active'));
+      document.getElementById(`slide-${n}`).classList.add('active');
+
+      // Update indikator bawah
+      document.getElementById('slide-indicator').textContent = `Slide ${n} dari ${totalSlides}`;
+      document.getElementById('btn-prev').disabled = n === 1;
+      document.getElementById('btn-next').disabled = n === totalSlides;
+
+      // Update nav pill atas
+      document.querySelectorAll('.nav-pill').forEach(btn => {
+        const isCurrent = Number(btn.dataset.nav) === n;
+        btn.className = isCurrent
+          ? 'nav-pill px-3 py-1.5 rounded-full text-xs font-bold bg-mint-700 text-white shadow-sm transition-all whitespace-nowrap'
+          : 'nav-pill px-3 py-1.5 rounded-full text-xs font-semibold text-mint-800 hover:bg-mint-200/70 transition-all whitespace-nowrap';
+      });
+
+      // Update dots
+      document.querySelectorAll('.dot-ind').forEach(dot => {
+        const isCurrent = Number(dot.dataset.dot) === n;
+        dot.className = isCurrent
+          ? 'dot-ind w-6 h-2.5 rounded-full bg-mint-700 transition-all'
+          : 'dot-ind w-2.5 h-2.5 rounded-full bg-mint-300 hover:bg-mint-500 transition-all';
+      });
+
+      // Scroll ke atas
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      // Inisialisasi Chart.js ketika pertama kali dibutuhkan
+      if (!chartsInitialized && (n === 2 || n === 4)) {
+        setTimeout(() => {
+          initGlobalPDBChart();
+          initTrendChart();
+          chartsInitialized = true;
+        }, 50);
+      }
+    }
+
+    function prevSlide() { goToSlide(currentSlide - 1); }
+    function nextSlide() { goToSlide(currentSlide + 1); }
+
+    // Navigasi keyboard (Panah Kiri / Kanan)
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+    });
+
+    // =========================================================================
+    // 2. SLIDE 2: DATA & LOGIKA GRAFIK GLOBAL PDB + SWOT
+    // =========================================================================
+    let chartGlobalInstance = null;
+
+    function initGlobalPDBChart() {
+      const ctx = document.getElementById('chartGlobalPDB');
+      if (!ctx || chartGlobalInstance) return;
+
+      chartGlobalInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Tiongkok', 'Vietnam', 'Korea Selatan', 'Singapura', 'AS', 'India', 'Indonesia'],
+          datasets: [
+            { label: 'Industri Pengolahan', data: [41.0, 27.8, 28.3, 19.8, 11.1, 18.9, 18.9], backgroundColor: '#1E825A' },
+            { label: 'Perdagangan', data: [13.5, 11.1, 8.8, 23.3, 13.5, 13.1, 13.1], backgroundColor: '#D97706' },
+            { label: 'Pertanian', data: [9.8, 13.6, 0, 0, 0, 16.4, 12.5], backgroundColor: '#10B981' },
+            { label: 'Pertambangan', data: [0, 0, 0, 0, 0, 0, 10.6], backgroundColor: '#78350F' },
+            { label: 'Konstruksi', data: [0, 6.9, 0, 0, 0, 9.4, 9.9], backgroundColor: '#EAB308' },
+            { label: 'Jasa Keuangan', data: [9.7, 0, 0, 14.4, 0, 0, 4.2], backgroundColor: '#0EA5E9' },
+            { label: 'Real Estate', data: [9.0, 0, 7.2, 0, 14.9, 18.4, 2.4], backgroundColor: '#1E3A8A' },
+            { label: 'Jasa Perusahaan', data: [0, 0, 8.5, 8.6, 14.0, 0, 1.8], backgroundColor: '#6366F1' },
+            { label: 'Adm. Pemerintah', data: [0, 0, 7.0, 0, 12.4, 0, 3.0], backgroundColor: '#64748B' },
+            { label: 'Transp. & Gudang', data: [0, 5.6, 0, 10.2, 0, 0, 5.7], backgroundColor: '#EA580C' },
+            { label: 'Lainnya', data: [17.0, 35.0, 40.2, 23.7, 34.1, 23.8, 17.9], backgroundColor: '#CBD5E1' }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } },
+            tooltip: {
+              callbacks: {
+                label: (c) => c.raw > 0 ? `${c.dataset.label}: ${c.raw.toFixed(1)}%` : null
+              }
+            }
+          },
+          scales: {
+            x: { stacked: true, grid: { display: false } },
+            y: { stacked: true, max: 100, ticks: { callback: v => v + '%' } }
+          }
+        }
+      });
+    }
+
+    const swotData = {
+      'Tiongkok': {
+        s: 'Rantai pasok manufaktur terintegrasi penuh (41,0% PDB), skala ekonomi masif yang menciptakan basis PPN dan bea keluar/masuk sangat besar.',
+        w: 'Indonesia masih bergantung pada bahan baku/komoditas primer (Pertambangan 10,6%) dengan pangsa manufaktur 18,9%, sehingga penerimaan rentan fluktuasi harga global.',
+        o: 'Peluang relokasi pabrik dari Tiongkok ("China+1") ke Indonesia serta penguatan kerja sama hilirisasi logam dasar dan baterai EV.',
+        t: 'Banjir produk impor berharga murah dari Tiongkok menekan industri padat karya domestik dan menggerus basis PPh Badan manufaktur lokal.'
+      },
+      'Vietnam': {
+        s: 'Agresif menarik FDI manufaktur berorientasi ekspor (27,8% PDB) didukung jaringan FTA yang luas dan kepastian insentif fiskal.',
+        w: 'Dibanding Vietnam, biaya logistik Indonesia relatif lebih tinggi dan tingkat penyerapan tenaga kerja manufaktur ekspor masih tertinggal.',
+        o: 'Pasar domestik Indonesia jauh lebih besar untuk menopang konsumsi & PPN, ditambah keunggulan cadangan mineral strategis untuk hilirisasi.',
+        t: 'Persaingan ketat merebut investasi global (global minimum tax & insentif fiskal) dapat mengalihkan basis pajak perusahaan multinasional ke Vietnam.'
+      },
+      'Korea Selatan': {
+        s: 'Manufaktur berteknologi tinggi (28,3% PDB) dan belanja R&D sangat tinggi, menghasilkan PPh Badan dan royalti bernilai tambah besar.',
+        w: 'Struktur industri Indonesia masih didominasi teknologi menengah-rendah dengan rasio R&D rendah, membatasi potensi pajak korporasi berprofit tinggi.',
+        o: 'Bonus demografi dan transisi digital membuka peluang Indonesia membangun industri semikonduktor, otomotif listrik, dan ekonomi kreatif.',
+        t: 'Kesenjangan kompetensi SDM vokasi dan otomasi global dapat menghambat Indonesia naik kelas keluar dari perangkap pendapatan menengah.'
+      },
+      'Singapura': {
+        s: 'Pusat perdagangan (23,3%), jasa keuangan (14,4%), dan logistik regional (10,2%) dengan tingkat kepatuhan pajak serta administrasi digital sangat tinggi.',
+        w: 'Ekosistem jasa keuangan dan logistik Indonesia masih terfragmentasi; dominasi sektor informal menahan laju optimalisasi tax ratio nasional.',
+        o: 'Implementasi Coretax dan integrasi sistem kepabeanan Indonesia dapat mendorong lompatan efisiensi dan kepatuhan sukarela wajib pajak.',
+        t: 'Risiko penghindaran pajak lintas batas (transfer pricing) ke yurisdiksi bertarif rendah mengancam basis pajak perusahaan multinasional.'
+      },
+      'AS': {
+        s: 'Ekonomi berbasis jasa perusahaan (14,0%), properti (14,9%), dan inovasi digital bernilai tinggi dengan dominasi penerimaan PPh Orang Pribadi yang stabil.',
+        w: 'Basis PPh Orang Pribadi Indonesia masih relatif sempit dibandingkan PPN/PPh Badan karena rendahnya proporsi pekerja berpenghasilan di atas PTKP.',
+        o: 'Potensi pemajakan ekonomi digital (PMSE) dan pertumbuhan kelas menengah Indonesia menjadi sumber penerimaan pajak jangka panjang.',
+        t: 'Volatilitas suku bunga global dan kebijakan tarif proteksionis AS dapat memicu perlambatan ekspor serta menekan penerimaan bea keluar.'
+      },
+      'India': {
+        s: 'Kekuatan ekspor jasa TI global dan pertumbuhan ekonomi domestik kuat, didukung reformasi sistem pajak barang dan jasa (GST) terintegrasi.',
+        w: 'Sektor pertanian Indonesia (12,5%) dan India (16,4%) sama-sama besar namun berkontribusi pajak rendah karena dominasi skala mikro/informal.',
+        o: 'Pengembangan pusat talenta digital dan integrasi NIK–NPWP berpotensi memperluas basis pajak individu maupun korporasi jasa di Indonesia.',
+        t: 'Persaingan global di sektor layanan digital dan tantangan ketahanan pangan akibat perubahan iklim dapat membebani subsidi fiskal.'
+      }
+    };
+
+    function renderSWOT(country) {
+      // Update style tab aktif
+      document.querySelectorAll('.swot-tab').forEach(btn => {
+        const active = btn.dataset.swot === country;
+        btn.className = active
+          ? 'swot-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-700 text-white shadow-sm transition-all'
+          : 'swot-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-100 text-mint-800 hover:bg-mint-200 transition-all';
+      });
+
+      const d = swotData[country];
+      document.getElementById('swot-content').innerHTML = `
+        <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200">
+          <p class="text-[11px] font-extrabold text-emerald-800 uppercase mb-0.5">S — Strengths (${country})</p>
+          <p class="text-xs text-emerald-950 leading-relaxed">${d.s}</p>
+        </div>
+        <div class="p-3 rounded-xl bg-amber-50 border border-amber-200">
+          <p class="text-[11px] font-extrabold text-amber-800 uppercase mb-0.5">W — Weaknesses (Posisi Indonesia)</p>
+          <p class="text-xs text-amber-950 leading-relaxed">${d.w}</p>
+        </div>
+        <div class="p-3 rounded-xl bg-sky-50 border border-sky-200">
+          <p class="text-[11px] font-extrabold text-sky-800 uppercase mb-0.5">O — Opportunities (Peluang Indonesia)</p>
+          <p class="text-xs text-sky-950 leading-relaxed">${d.o}</p>
+        </div>
+        <div class="p-3 rounded-xl bg-rose-50 border border-rose-200">
+          <p class="text-[11px] font-extrabold text-rose-800 uppercase mb-0.5">T — Threats (Tantangan Fiskal)</p>
+          <p class="text-xs text-rose-950 leading-relaxed">${d.t}</p>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 3. SLIDE 3: SEBARAN 36 PROVINSI (SATU SET FILTER TUNGGAL)
+    // =========================================================================
+    const provincesData = [
+      { nama: 'Aceh', sektor: 'Pertanian', pct: 30 },
+      { nama: 'Sumut', sektor: 'Pertanian', pct: 24 },
+      { nama: 'Riau', sektor: 'Industri Pengolahan', pct: 28 },
+      { nama: 'Sumbar', sektor: 'Pertanian', pct: 21 },
+      { nama: 'Jambi', sektor: 'Pertanian', pct: 32 },
+      { nama: 'Bengkulu', sektor: 'Pertanian', pct: 29 },
+      { nama: 'Sumsel', sektor: 'Pertambangan', pct: 26 },
+      { nama: 'Kep. Babel', sektor: 'Industri Pengolahan', pct: 21 },
+      { nama: 'Lampung', sektor: 'Pertanian', pct: 27 },
+      { nama: 'Banten', sektor: 'Industri Pengolahan', pct: 30 },
+      { nama: 'Jakarta', sektor: 'Perdagangan', pct: 18 },
+      { nama: 'Jabar', sektor: 'Industri Pengolahan', pct: 42 },
+      { nama: 'Jateng', sektor: 'Industri Pengolahan', pct: 34 },
+      { nama: 'DIY', sektor: 'Akomodasi & Makan Minum', pct: 10 },
+      { nama: 'Jatim', sektor: 'Industri Pengolahan', pct: 31 },
+      { nama: 'Bali', sektor: 'Akomodasi & Makan Minum', pct: 20 },
+      { nama: 'NTB', sektor: 'Pertanian', pct: 22 },
+      { nama: 'NTT', sektor: 'Pertanian', pct: 29 },
+      { nama: 'Kalbar', sektor: 'Pertanian', pct: 21 },
+      { nama: 'Kalteng', sektor: 'Pertanian', pct: 21 },
+      { nama: 'Kalsel', sektor: 'Pertambangan', pct: 31 },
+      { nama: 'Kaltim', sektor: 'Pertambangan', pct: 45 },
+      { nama: 'Kalut', sektor: 'Pertambangan', pct: 33 },
+      { nama: 'Sulut', sektor: 'Pertanian', pct: 21 },
+      { nama: 'Gorontalo', sektor: 'Pertanian', pct: 38 },
+      { nama: 'Sulteng', sektor: 'Industri Pengolahan', pct: 41 },
+      { nama: 'Sulbar', sektor: 'Pertanian', pct: 45 },
+      { nama: 'Sulsel', sektor: 'Pertanian', pct: 22 },
+      { nama: 'Sultra', sektor: 'Pertambangan', pct: 21 },
+      { nama: 'Malut', sektor: 'Industri Pengolahan', pct: 32 },
+      { nama: 'Maluku', sektor: 'Adm. Pemerintahan', pct: 22 },
+      { nama: 'Papua Barat', sektor: 'Industri Pengolahan', pct: 32 },
+      { nama: 'Papua', sektor: 'Konstruksi', pct: 26 },
+      { nama: 'Papua Tengah', sektor: 'Pertambangan', pct: 77 },
+      { nama: 'Papua Pegunungan', sektor: 'Konstruksi', pct: 20 },
+      { nama: 'Papua Selatan', sektor: 'Pertanian', pct: 23 }
+    ];
+
+    const sectorColors = {
+      'Pertanian': { bg: 'bg-emerald-50', border: 'border-emerald-300', badge: 'bg-emerald-600 text-white', bar: 'bg-emerald-500' },
+      'Industri Pengolahan': { bg: 'bg-amber-50', border: 'border-amber-300', badge: 'bg-amber-500 text-white', bar: 'bg-amber-500' },
+      'Pertambangan': { bg: 'bg-orange-50', border: 'border-orange-300', badge: 'bg-amber-900 text-white', bar: 'bg-amber-800' },
+      'Perdagangan': { bg: 'bg-rose-50', border: 'border-rose-300', badge: 'bg-rose-600 text-white', bar: 'bg-rose-500' },
+      'Akomodasi & Makan Minum': { bg: 'bg-orange-50', border: 'border-orange-300', badge: 'bg-orange-500 text-white', bar: 'bg-orange-500' },
+      'Adm. Pemerintahan': { bg: 'bg-slate-100', border: 'border-slate-300', badge: 'bg-slate-600 text-white', bar: 'bg-slate-500' },
+      'Konstruksi': { bg: 'bg-lime-50', border: 'border-lime-300', badge: 'bg-lime-700 text-white', bar: 'bg-lime-600' }
+    };
+
+    const filterCategories = [
+      'Semua Wilayah',
+      'Pertanian',
+      'Industri Pengolahan',
+      'Pertambangan',
+      'Perdagangan',
+      'Akomodasi & Makan Minum',
+      'Adm. Pemerintahan',
+      'Konstruksi'
+    ];
+
+    let activeSectorFilter = 'Semua Wilayah';
+
+    function renderFilterBar() {
+      const container = document.getElementById('sector-filter-bar');
+      container.innerHTML = filterCategories.map(cat => {
+        const isActive = cat === activeSectorFilter;
+        const cls = isActive
+          ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-mint-700 text-white shadow-sm transition-all'
+          : 'px-3 py-1.5 rounded-full text-xs font-semibold bg-mint-100 text-mint-800 hover:bg-mint-200 transition-all';
+        return `<button onclick="setSectorFilter('${cat}')" class="${cls}">${cat}</button>`;
+      }).join('');
+    }
+
+    function setSectorFilter(cat) {
+      activeSectorFilter = cat;
+      renderFilterBar();
+      renderProvinces();
+    }
+
+    function renderProvinces() {
+      const q = (document.getElementById('province-search')?.value || '').toLowerCase();
+      const filtered = provincesData.filter(p => {
+        const matchSector = activeSectorFilter === 'Semua Wilayah' || p.sektor === activeSectorFilter;
+        const matchName = p.nama.toLowerCase().includes(q);
+        return matchSector && matchName;
+      });
+
+      document.getElementById('province-count-label').textContent =
+        `Menampilkan ${filtered.length} dari ${provincesData.length} provinsi`;
+
+      const grid = document.getElementById('province-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-8 text-sm text-mint-700">Tidak ada provinsi yang sesuai dengan pencarian.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const style = sectorColors[p.sektor];
+        return `
+          <div class="rounded-xl p-3 border ${style.bg} ${style.border} flex flex-col justify-between transition-transform hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex items-start justify-between gap-1 mb-2">
+              <p class="text-xs font-extrabold text-mint-950 leading-tight">${p.nama}</p>
+              <span class="text-xs font-black text-mint-900">${p.pct}%</span>
+            </div>
+            <div class="w-full h-1.5 bg-white/80 rounded-full overflow-hidden mb-2">
+              <div class="${style.bar} h-full rounded-full" style="width:${Math.min(p.pct, 100)}%"></div>
+            </div>
+            <span class="inline-block text-[10px] font-bold px-1.5 py-0.5 rounded ${style.badge} truncate">${p.sektor}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 4. SLIDE 4: GRAFIK TREN TRIWULANAN (2023–2025)
+    // =========================================================================
+    let chartTrendInstance = null;
+
+    function initTrendChart() {
+      const ctx = document.getElementById('chartTrends');
+      if (!ctx || chartTrendInstance) return;
+
+      const labels = [
+        'Q1 23', 'Q2 23', 'Q3 23', 'Q4 23',
+        'Q1 24', 'Q2 24', 'Q3 24', 'Q4 24',
+        'Q1 25', 'Q2 25', 'Q3 25*', 'Q4 25*'
+      ];
+
+      chartTrendInstance = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Industri Pengolahan (%)',
+              data: [4.4, 4.9, 5.2, 4.1, 4.1, 3.9, 4.7, 4.9, 4.5, 4.8, 5.1, 5.4],
+              borderColor: '#1E825A',
+              backgroundColor: 'rgba(30, 130, 90, 0.1)',
+              tension: 0.35,
+              borderWidth: 3,
+              pointRadius: 4,
+              segment: { borderDash: c => c.p1DataIndex >= 10 ? [6, 5] : undefined }
+            },
+            {
+              label: 'Perdagangan (%)',
+              data: [4.9, 5.4, 5.1, 4.6, 4.6, 4.8, 5.2, 5.0, 5.1, 4.8, 5.4, 5.7],
+              borderColor: '#D97706',
+              backgroundColor: 'rgba(217, 119, 6, 0.1)',
+              tension: 0.35,
+              borderWidth: 3,
+              pointRadius: 4,
+              segment: { borderDash: c => c.p1DataIndex >= 10 ? [6, 5] : undefined }
+            },
+            {
+              label: 'Pertambangan (%)',
+              data: [4.9, 5.0, 7.0, 7.5, 9.3, 3.2, 3.5, 4.0, 2.0, 3.2, 4.8, 4.3],
+              borderColor: '#0D9488',
+              backgroundColor: 'rgba(13, 148, 136, 0.1)',
+              tension: 0.35,
+              borderWidth: 3,
+              pointRadius: 4,
+              segment: { borderDash: c => c.p1DataIndex >= 10 ? [6, 5] : undefined }
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { position: 'bottom', labels: { boxWidth: 14, font: { size: 12 } } }
+          },
+          scales: {
+            y: {
+              title: { display: true, text: 'Pertumbuhan YoY (%)' },
+              suggestedMin: 1,
+              suggestedMax: 10
+            }
+          }
+        }
+      });
+    }
+
+    function toggleTrendDataset(idx) {
+      if (!chartTrendInstance) return;
+      chartTrendInstance.data.datasets.forEach((ds, i) => {
+        ds.hidden = idx !== 'all' && i !== idx;
+      });
+      chartTrendInstance.update();
+
+      document.querySelectorAll('.trend-btn').forEach(btn => {
+        btn.className = 'trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-100 text-mint-800';
+      });
+      const activeBtn = document.getElementById(`trend-btn-${idx}`);
+      if (activeBtn) activeBtn.className = 'trend-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-mint-700 text-white';
+    }
+
+    // =========================================================================
+    // 5. SLIDE 5: TABEL SORTABLE PDB SEKTORAL VS PAJAK BRUTO
+    // =========================================================================
+    const taxGdpData = [
+      { sektor: 'Industri Pengolahan', pdbDist: 18.66, pdbGrowth: 4.65, taxDist: 28.08, taxGrowth: 6.32 },
+      { sektor: 'Perdagangan', pdbDist: 12.95, pdbGrowth: 5.08, taxDist: 23.63, taxGrowth: 13.91 },
+      { sektor: 'Pertanian', pdbDist: 12.51, pdbGrowth: 1.41, taxDist: 1.75, taxGrowth: 8.89 },
+      { sektor: 'Pertambangan', pdbDist: 10.63, pdbGrowth: 5.13, taxDist: 13.24, taxGrowth: 13.75 },
+      { sektor: 'Konstruksi', pdbDist: 9.93, pdbGrowth: 4.65, taxDist: 2.98, taxGrowth: -2.41 },
+      { sektor: 'Transportasi & Pergudangan', pdbDist: 5.68, pdbGrowth: 14.17, taxDist: 3.70, taxGrowth: 10.27 },
+      { sektor: 'Infokom', pdbDist: 4.24, pdbGrowth: 7.63, taxDist: 2.82, taxGrowth: 7.09 },
+      { sektor: 'Jasa Keuangan', pdbDist: 4.15, pdbGrowth: 3.81, taxDist: 9.70, taxGrowth: 10.68 },
+      { sektor: 'Adm. Pemerintahan', pdbDist: 3.03, pdbGrowth: 3.48, taxDist: 5.16, taxGrowth: 43.37 },
+      { sektor: 'Jasa Pendidikan', pdbDist: 2.83, pdbGrowth: 2.02, taxDist: 0.21, taxGrowth: 16.93 },
+      { sektor: 'Akomodasi & Makan Minum', pdbDist: 2.52, pdbGrowth: 10.17, taxDist: 0.38, taxGrowth: 34.31 },
+      { sektor: 'Real Estat', pdbDist: 2.42, pdbGrowth: 1.88, taxDist: 1.53, taxGrowth: 11.29 },
+      { sektor: 'Jasa Lainnya', pdbDist: 1.93, pdbGrowth: 9.93, taxDist: 0.38, taxGrowth: 39.88 },
+      { sektor: 'Jasa Perusahaan', pdbDist: 1.83, pdbGrowth: 8.46, taxDist: 2.82, taxGrowth: 14.36 },
+      { sektor: 'Jasa Kesehatan', pdbDist: 1.23, pdbGrowth: 5.18, taxDist: 0.52, taxGrowth: 12.46 },
+      { sektor: 'Pengadaan Listrik & Gas', pdbDist: 1.04, pdbGrowth: 5.43, taxDist: 1.48, taxGrowth: 2.52 },
+      { sektor: 'Pengadaan Air', pdbDist: 0.06, pdbGrowth: 3.23, taxDist: 0.13, taxGrowth: 12.48 }
+    ];
+
+    let sortCol = 'pdbDist';
+    let sortDir = 'desc';
+
+    function sortTable(col) {
+      if (sortCol === col) {
+        sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+      } else {
+        sortCol = col;
+        sortDir = col === 'sektor' ? 'asc' : 'desc';
+      }
+      renderTaxTable();
+    }
+
+    function renderTaxTable() {
+      const sorted = [...taxGdpData].sort((a, b) => {
+        const valA = a[sortCol];
+        const valB = b[sortCol];
+        if (typeof valA === 'string') {
+          return sortDir === 'asc' ? valA.localeCompare(valB) : valB.localeCompare(valA);
+        }
+        return sortDir === 'asc' ? valA - valB : valB - valA;
+      });
+
+      const tbody = document.getElementById('tax-gdp-tbody');
+      tbody.innerHTML = sorted.map(r => {
+        const ratio = (r.taxDist / r.pdbDist).toFixed(2);
+        const taxGrowthCls = r.taxGrowth < 0 ? 'text-rose-600 font-bold' : 'text-emerald-700 font-semibold';
+        const ratioBadge = ratio >= 1.2
+          ? 'bg-emerald-100 text-emerald-800'
+          : (ratio >= 0.6 ? 'bg-amber-100 text-amber-800' : 'bg-rose-100 text-rose-800');
+        return `
+          <tr class="hover:bg-mint-50/70 transition-colors">
+            <td class="px-4 py-2.5 font-semibold text-mint-900">${r.sektor}</td>
+            <td class="px-4 py-2.5 text-right tabular-nums">${r.pdbDist.toFixed(2)}%</td>
+            <td class="px-4 py-2.5 text-right tabular-nums">${r.pdbGrowth > 0 ? '+' : ''}${r.pdbGrowth.toFixed(2)}%</td>
+            <td class="px-4 py-2.5 text-right font-bold text-mint-900 tabular-nums">${r.taxDist.toFixed(2)}%</td>
+            <td class="px-4 py-2.5 text-right tabular-nums ${taxGrowthCls}">${r.taxGrowth > 0 ? '+' : ''}${r.taxGrowth.toFixed(2)}%</td>
+            <td class="px-4 py-2.5 text-center">
+              <span class="px-2 py-0.5 rounded-full text-xs font-bold ${ratioBadge}">${ratio}x</span>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Inisialisasi awal saat halaman dibuka
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSWOT('Tiongkok');
+      renderFilterBar();
+      renderProvinces();
+      renderTaxTable();
+      goToSlide(1);
+    });
+  </script>
+</body>
+</html>
+Menampilkan P 03 CAPT_TOM INTERAKTIF ANALISIS POTENSI PENERIMAAN NEGARA - PKN STAN.html.
